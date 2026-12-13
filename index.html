@@ -1,24 +1,165 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Engineering Projects</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Engineering Portfolio</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 40px 20px;
+            font-family: Arial, sans-serif;
+            background-color: #0d1420;
+            color: #e8eef6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        h1 {
+            margin-bottom: 10px;
+            font-size: 36px;
+        }
+
+        .subtitle {
+            color: #aab9cb;
+            margin-bottom: 40px;
+            line-height: 1.6;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #151f2e;
+            border: 1px solid #2b394b;
+            border-radius: 12px;
+            padding: 22px;
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            border-color: #8ec5ff;
+        }
+
+        .tags {
+            font-size: 12px;
+            color: #8ec5ff;
+            font-weight: bold;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+        }
+
+        .card h2 {
+            margin-top: 0;
+            margin-bottom: 12px;
+            font-size: 22px;
+        }
+
+        .card p {
+            color: #c3cfdb;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        .card a {
+            display: inline-block;
+            margin-top: 14px;
+            color: #8ec5ff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .card a:hover {
+            text-decoration: underline;
+        }
+
+        .footer {
+            margin-top: 40px;
+            color: #8d9caf;
+            font-size: 13px;
+            text-align: center;
+        }
+    </style>
 </head>
 <body>
+    <div class="container">
+        <h1>Engineering Portfolio</h1>
+        <p class="subtitle">
+            Selected projects in robotics, control systems, state estimation,
+            spacecraft GNC, and autonomous systems.
+        </p>
 
-<h2>Engineering Projects</h2>
+        <div class="projects">
 
-<ul>
-    <li><a href="https://github.com/James7thGit/Spacecraft-Quaternion-Attitude-Control-PID-Fuzzy-Logic-MIT-">Spacecraft Quaternion Attitude Control</a></li>
+            <div class="card">
+                <div class="tags">MATLAB · Simulink · Fuzzy Logic</div>
+                <h2>Spacecraft Quaternion Attitude Control</h2>
+                <p>
+                    Adaptive spacecraft attitude control system incorporating
+                    state-space modelling, Fuzzy-logic/MIT/PID control laws 
+                    demonstration, and MATLAB/Simulink implementation.
+                </p>
+                <a href="https://github.com/James7thGit/Spacecraft-Quaternion-Attitude-Control-PID-Fuzzy-Logic-MIT-" target="_blank">View Repository →</a>
+            </div>
 
-    <li><a href="https://github.com/James7thGit/UAV-Fault-Tolerant-Heading-Control">UAV FDIR Fault Tolerant Heading Control</a></li>
+            <div class="card">
+                <div class="tags">Kalman Filter · FDIR · Simulink</div>
+                <h2>UAV FDIR Fault Tolerant Heading Control</h2>
+                <p>
+                    Kalman-filter-based fault detection, isolation and
+                    fault-tolerant heading control for a fixed-wing UAV.
+                </p>
+                <a href="https://github.com/James7thGit/UAV-Fault-Tolerant-Heading-Control" target="_blank">View Repository →</a>
+            </div>
 
-    <li><a href="https://github.com/James7thGit/CPP-for-Robotics-Obstacle-Avoidance-Safety-Constraints">C++ for Robotics Obstacle Avoidance - Safety critical code</a></li>
+            <div class="card">
+                <div class="tags">C++ · Robotics Software</div>
+                <h2>C++ for Robotics Obstacle Avoidance - Safety-critical pipline</h2>
+                <p>
+                    Robotics programming project implemented, simulated, and 
+                    deployed remotely on TheConstructAI platform,
+                    including implementation files and technical presentation.
+                </p>
+                <a href="https://github.com/James7thGit/CPP-for-Robotics-Obstacle-Avoidance-Safety-Constraints" target="_blank">View Repository →</a>
+            </div>
 
-    <li><a href="https://github.com/James7thGit/EKF-Landmark-Localization-Autonomous-Vehicle"> Extended Kalman Filter (EKF)-Based Landmark Localization</a></li>
+            <div class="card">
+                <div class="tags">Python · EKF · Localization</div>
+                <h2>EKF-Based Landmark Localization</h2>
+                <p>
+                    Extended Kalman Filter implementation for vehicle
+                    localization using landmark-based observations.
+                </p>
+                <a href="https://github.com/James7thGit/EKF-Landmark-Localization-Autonomous-Vehicle" target="_blank">View Repository →</a>
+            </div>
 
-    <li><a href="https://github.com/James7thGit/ES-EKF-Multi-Sensor-Fusion"> Error-State Extended Kalman Filter (ES-EKF) for Multi-Sensor Fusion</a></li>
-    
-</ul>
+            <div class="card">
+                <div class="tags">Python · ES-EKF · IMU/GNSS/LiDAR</div>
+                <h2>ES-EKF Multi-Sensor Fusion</h2>
+                <p>
+                    Error-State Extended Kalman Filter for multi-sensor fusion,
+                    incorporating quaternion-based attitude estimation.
+                </p>
+                <a href="https://github.com/James7thGit/ES-EKF-Multi-Sensor-Fusion" target="_blank">View Repository →</a>
+            </div>
 
+        </div>
+
+        <div class="footer">
+            Engineering Portfolio | Selected GitHub Projects
+        </div>
+    </div>
 </body>
 </html>
